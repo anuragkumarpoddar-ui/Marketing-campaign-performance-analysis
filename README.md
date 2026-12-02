@@ -169,7 +169,6 @@ The campaign performance of Facebook Ads and AdWords was compared using key metr
 
 <img width="925" height="726" alt="image" src="https://github.com/user-attachments/assets/263f4303-8df7-4269-936c-01fa754ba88a" />
 
-
 ---
 
 ## 3️⃣ Correlation Analysis
