@@ -62,7 +62,6 @@ The key objectives of this project are to:
 
 ---
 
-
 ## 📂 Dataset
 
 The dataset contains **365 daily observations** covering the period from **January 1, 2019, to December 31, 2019**.
