@@ -181,7 +181,6 @@ Particular attention was given to the relationship between:
 * Advertising cost and conversions
 * Other relevant campaign performance metrics
 
-
 ---
 
 ## 4️⃣ Hypothesis Testing
