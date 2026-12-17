@@ -210,7 +210,6 @@ The analysis uses a significance level of:
 
 <img width="916" height="357" alt="image" src="https://github.com/user-attachments/assets/ad757c5c-1d9b-45b5-8701-5f69cc68c77a" />
 
-
 ---
 
 ## 5️⃣ Regression Analysis
